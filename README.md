@@ -1,4 +1,4 @@
-# 📚 Awesome Online Safety & Parental Control Resources for Families
+# [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 📚 Awesome Online Safety & Parental Control Resources for Families
 
 A curated list of high-quality resources for parents, caregivers, and educators.
 
